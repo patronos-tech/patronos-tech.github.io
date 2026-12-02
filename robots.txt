@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://patronos-tech.github.io/sitemap.xml
