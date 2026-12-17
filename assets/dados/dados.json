@@ -1,0 +1,118 @@
+{
+  "empresa": {
+    "nome": "Patronos Tech",
+    "slogan": "Um contato para resolver tudo",
+    "whatsapp": "5511952544885",
+    "telefoneExibicao": "(11) 95254-4885",
+    "email": "[PREENCHER]",
+    "razaoSocial": "[PREENCHER]",
+    "cnpj": "[PREENCHER]",
+    "endereco": "[PREENCHER]",
+    "instagram": "[PREENCHER]",
+    "facebook": "[PREENCHER]",
+    "googlePerfil": "[PREENCHER]",
+    "googleAvaliacoes": "[PREENCHER]"
+  },
+  "whatsapp": {
+    "mensagem": "Olá! Vim pelo site e quero um orçamento{servico}. Código: {codigo}",
+    "codigos": {
+      "SITE-INICIO": "",
+      "SITE-ELETRICA": " de elétrica",
+      "SITE-AR": " de ar-condicionado",
+      "SITE-CFTV": " de CFTV e segurança",
+      "SITE-REDES": " de redes e telefonia",
+      "SITE-AUTOMACAO": " de automação",
+      "SITE-MOVEIS": " de montagem de móveis",
+      "SITE-MANUTENCAO": " de manutenção geral",
+      "SITE-CONDOMINIOS": " para condomínio ou empresa",
+      "SITE-AREA": ""
+    }
+  },
+  "imagens": {
+    "topo": {
+      "foto": "",
+      "alt": "Técnico testando um quadro elétrico com multímetro"
+    },
+    "eletrica": {
+      "foto": "",
+      "alt": "Quadro elétrico com disjuntores e fiação organizada"
+    },
+    "ar": {
+      "foto": "",
+      "alt": "Ar-condicionado split na parede marcando 22 graus"
+    },
+    "cftv": {
+      "foto": "",
+      "alt": "Duas câmeras de segurança instaladas na parede"
+    },
+    "redes": {
+      "foto": "",
+      "alt": "Cabos de rede azuis conectados a um switch"
+    },
+    "automacao": {
+      "foto": "",
+      "alt": "Assistente de voz e celular para controlar a casa"
+    },
+    "fechadura": {
+      "foto": "",
+      "alt": "Celular abrindo uma fechadura eletrônica na porta"
+    },
+    "cerca": {
+      "foto": "",
+      "alt": "Cerca elétrica instalada no alto de um muro"
+    },
+    "moveis": {
+      "foto": "",
+      "alt": "Mão segurando uma parafusadeira"
+    },
+    "manutencao": {
+      "foto": "",
+      "alt": "Ferramentas manuais organizadas em um painel"
+    },
+    "condominios": {
+      "foto": "",
+      "alt": "Prédio residencial sob céu azul"
+    },
+    "zona-norte": {
+      "foto": "",
+      "alt": "Vista noturna de prédios de São Paulo"
+    },
+    "alphaville": {
+      "foto": "",
+      "alt": "Casa moderna com janelas amplas ao entardecer"
+    },
+    "praia": {
+      "foto": "",
+      "alt": "Cidade litorânea com praia extensa"
+    },
+    "diferenciais": {
+      "foto": "",
+      "alt": "Mão segurando um multímetro durante um teste"
+    },
+    "sobre": {
+      "foto": "",
+      "alt": "Ferramentas penduradas em uma parede"
+    },
+    "dica-fiacao": {
+      "foto": "",
+      "alt": "Fios conectados a uma caixa de interruptor"
+    },
+    "dica-ar": {
+      "foto": "",
+      "alt": "Ar-condicionado branco instalado na parede"
+    },
+    "dica-cameras": {
+      "foto": "",
+      "alt": "Câmera de segurança branca presa na parede"
+    },
+    "dica-moveis": {
+      "foto": "",
+      "alt": "Chave de fenda fixando um suporte metálico"
+    }
+  },
+  "fotos": [],
+  "medicao": {
+    "cloudflareToken": "",
+    "umamiId": ""
+  }
+}

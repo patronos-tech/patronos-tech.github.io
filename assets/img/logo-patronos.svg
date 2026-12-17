@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120"><svg x="0" y="12" width="118" height="96" viewBox="132 92 612 496">
+<defs>
+<linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#fff1b0"/><stop offset=".3" stop-color="#e6b940"/><stop offset=".58" stop-color="#b8861c"/><stop offset=".8" stop-color="#f1cc5e"/><stop offset="1" stop-color="#8a6312"/>
+</linearGradient>
+</defs>
+<g fill="url(#g)">
+<path d="M300 105H600C692 105 740 165 727 250C714 335 655 385 568 385H470L490 292H560C601 292 626 274 631 244C636 214 616 195 580 195H270Z"/>
+<path d="M446 195H506L490 292L470 385L412 570H326Z"/>
+<path d="M255 235H356L310 384L478 330L352 400L146 574Z" stroke="#0b0b0c" stroke-width="11" stroke-linejoin="miter" paint-order="stroke"/>
+</g>
+</svg><text x="138" y="70" font-family="Montserrat,Arial,sans-serif" font-weight="800" font-size="44" letter-spacing="3" fill="#f6f5f2">PATRONOS <tspan fill="#d4af37">TECH</tspan></text><text x="140" y="100" font-family="Montserrat,Arial,sans-serif" font-weight="600" font-size="14" letter-spacing="3.2" fill="#b8b5ad">MANUTENÇÃO RESIDENCIAL E COMERCIAL</text></svg>
