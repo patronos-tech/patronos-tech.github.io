@@ -189,6 +189,9 @@ a.card:hover .more::after{transform:translateX(4px)}
   .ptable tr{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--line2)}
   .ptable td{border:0;padding:0}
 }
+.pcond{list-style:none;padding:0;margin:18px 0 0;display:grid;gap:8px;font-size:.9rem;color:var(--muted);max-width:860px}
+.pcond li{padding-left:22px;position:relative}
+.pcond li::before{content:"";position:absolute;left:4px;top:.62em;width:7px;height:7px;border-radius:2px;background:var(--gold-d);transform:rotate(45deg)}
 .note{font-size:.85rem;color:var(--soft);margin-top:12px;display:flex;gap:8px;align-items:flex-start}
 .note::before{content:"i";flex:none;width:18px;height:18px;border-radius:50%;border:1px solid var(--gold-d);color:var(--gold);font-size:.7rem;font-weight:800;display:grid;place-items:center;margin-top:2px}
 

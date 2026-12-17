@@ -26,6 +26,18 @@
       "SITE-MANUTENCAO": " de manutenção geral",
       "SITE-CONDOMINIOS": " para condomínio ou empresa",
       "SITE-AREA": ""
+    },
+    "rastreio": {
+      "SITE-INICIO": "",
+      "SITE-ELETRICA": "",
+      "SITE-AR": "",
+      "SITE-CFTV": "",
+      "SITE-REDES": "",
+      "SITE-AUTOMACAO": "",
+      "SITE-MOVEIS": "",
+      "SITE-MANUTENCAO": "",
+      "SITE-CONDOMINIOS": "",
+      "SITE-AREA": ""
     }
   },
   "imagens": {

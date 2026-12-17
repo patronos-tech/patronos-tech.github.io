@@ -39,11 +39,27 @@
     return String(s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; });
   }
 
+  /* ---- Código de rastreio do sistema Patronos IA (PT + 5 letras/números, ex.: PT9CRUS) ----
+     Um post ou flyer pode apontar para o site com ?c=PT9CRUS: o código fica guardado só nesta aba
+     (sessionStorage, sem cookie e sem identificar ninguém) e vai na mensagem do WhatsApp, onde o CRM
+     o reconhece e atribui o cliente à peça. Sem código na URL, vale o mapa whatsapp.rastreio do
+     dados.json (SITE-ELETRICA -> código PT cadastrado no sistema) e, por último, o código SITE-*. */
+  var PT_RE = /^PT[2-9A-HJ-NP-Z]{5}$/;
+  function normPT(v) { var c = String(v || "").replace(/[^A-Za-z0-9]/g, "").toUpperCase(); return PT_RE.test(c) ? c : ""; }
+  var ptOrigem = "";
+  try {
+    var q = new URLSearchParams(location.search);
+    ptOrigem = normPT(q.get("c") || q.get("codigo"));
+    if (ptOrigem) sessionStorage.setItem("pt_codigo", ptOrigem);
+    else ptOrigem = normPT(sessionStorage.getItem("pt_codigo"));
+  } catch (e) { /* navegador sem URLSearchParams/sessionStorage: segue com SITE-* */ }
+
   /* ---- Dados do painel ---- */
   var D = {};
   function linkWa(codigo, extra) {
     var W = D.whatsapp || {}, cods = W.codigos || {}, E = D.empresa || {};
     var serv = extra && extra.servico != null ? extra.servico : (cods[codigo] != null ? cods[codigo] : "");
+    codigo = ptOrigem || normPT((W.rastreio || {})[codigo]) || codigo;
     var msg = (W.mensagem || "Olá! Vim pelo site e quero um orçamento{servico}. Código: {codigo}");
     if (extra && extra.detalhes) msg = msg.replace(". Código:", ". " + extra.detalhes + " Código:");
     msg = msg.replace("{servico}", serv).replace("{codigo}", codigo);
