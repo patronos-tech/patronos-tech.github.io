@@ -26,7 +26,15 @@
       "SITE-MANUTENCAO": " de manutenção geral",
       "SITE-CONDOMINIOS": " para condomínio ou empresa",
       "SITE-AREA": "",
-      "SITE-ZONA-LESTE": " na Zona Leste"
+      "SITE-ZONA-LESTE": " na Zona Leste",
+      "SITE-ELETRICA-PARQUE-SAO-RAFAEL": " de elétrica no Parque São Rafael",
+      "SITE-ELETRICA-SAO-MATEUS": " de elétrica em São Mateus",
+      "SITE-ELETRICA-SAPOPEMBA": " de elétrica em Sapopemba",
+      "SITE-ELETRICA-ITAQUERA": " de elétrica em Itaquera",
+      "SITE-AR-PARQUE-SAO-RAFAEL": " de ar-condicionado no Parque São Rafael",
+      "SITE-AR-SAO-MATEUS": " de ar-condicionado em São Mateus",
+      "SITE-AR-SAPOPEMBA": " de ar-condicionado em Sapopemba",
+      "SITE-AR-ITAQUERA": " de ar-condicionado em Itaquera"
     },
     "rastreio": {
       "SITE-INICIO": "",
@@ -39,21 +47,29 @@
       "SITE-MANUTENCAO": "",
       "SITE-CONDOMINIOS": "",
       "SITE-AREA": "",
-      "SITE-ZONA-LESTE": ""
+      "SITE-ZONA-LESTE": "",
+      "SITE-ELETRICA-PARQUE-SAO-RAFAEL": "",
+      "SITE-ELETRICA-SAO-MATEUS": "",
+      "SITE-ELETRICA-SAPOPEMBA": "",
+      "SITE-ELETRICA-ITAQUERA": "",
+      "SITE-AR-PARQUE-SAO-RAFAEL": "",
+      "SITE-AR-SAO-MATEUS": "",
+      "SITE-AR-SAPOPEMBA": "",
+      "SITE-AR-ITAQUERA": ""
     }
   },
   "imagens": {
     "topo": {
-      "foto": "",
-      "alt": "Técnico testando um quadro elétrico com multímetro"
+      "foto": "/assets/img/trabalhos/capa.svg",
+      "alt": "Condensadora de ar-condicionado instalada em prédio com telhados de São Paulo ao fundo"
     },
     "eletrica": {
       "foto": "",
       "alt": "Quadro elétrico com disjuntores e fiação organizada"
     },
     "ar": {
-      "foto": "",
-      "alt": "Ar-condicionado split na parede marcando 22 graus"
+      "foto": "/assets/img/trabalhos/split-instalado.svg",
+      "alt": "Ar-condicionado split branco instalado e alinhado sobre janela basculante"
     },
     "cftv": {
       "foto": "",
@@ -76,12 +92,12 @@
       "alt": "Cerca elétrica instalada no alto de um muro"
     },
     "moveis": {
-      "foto": "",
-      "alt": "Mão segurando uma parafusadeira"
+      "foto": "/assets/img/trabalhos/moveis.svg",
+      "alt": "Armário de cozinha montado em ambiente organizado"
     },
     "manutencao": {
-      "foto": "",
-      "alt": "Ferramentas manuais organizadas em um painel"
+      "foto": "/assets/img/trabalhos/caixa-dagua.svg",
+      "alt": "Caixa d’água com tubulação nova em laje"
     },
     "condominios": {
       "foto": "",
@@ -124,11 +140,52 @@
       "alt": "Chave de fenda fixando um suporte metálico"
     },
     "zona-leste": {
-      "foto": "",
-      "alt": "Vista noturna de prédios de São Paulo"
+      "foto": "/assets/img/trabalhos/capa.svg",
+      "alt": "Condensadora de ar-condicionado instalada em prédio na cidade de São Paulo"
     }
   },
-  "fotos": [],
+  "fotos": [
+    {
+      "arquivo": "/assets/img/trabalhos/capa.svg",
+      "servico": "ar",
+      "legenda": "Condensadora instalada em prédio, com São Paulo ao fundo"
+    },
+    {
+      "arquivo": "/assets/img/trabalhos/antes-depois-ar.svg",
+      "servico": "ar",
+      "legenda": "Antes e depois de limpeza de evaporadora"
+    },
+    {
+      "arquivo": "/assets/img/trabalhos/split-preto.svg",
+      "servico": "ar",
+      "legenda": "Split preto instalado em ambiente limpo"
+    },
+    {
+      "arquivo": "/assets/img/trabalhos/manifold.svg",
+      "servico": "ar",
+      "legenda": "Manifold em uso durante diagnóstico de ar-condicionado"
+    },
+    {
+      "arquivo": "/assets/img/trabalhos/split-instalado.svg",
+      "servico": "ar",
+      "legenda": "Split branco instalado sobre janela basculante"
+    },
+    {
+      "arquivo": "/assets/img/trabalhos/limpeza-ar.svg",
+      "servico": "ar",
+      "legenda": "Evaporadora antes e depois da limpeza"
+    },
+    {
+      "arquivo": "/assets/img/trabalhos/moveis.svg",
+      "servico": "moveis",
+      "legenda": "Armário de cozinha montado"
+    },
+    {
+      "arquivo": "/assets/img/trabalhos/caixa-dagua.svg",
+      "servico": "manutencao",
+      "legenda": "Caixa d’água com tubulação nova em laje"
+    }
+  ],
   "medicao": {
     "cloudflareToken": "",
     "umamiId": ""

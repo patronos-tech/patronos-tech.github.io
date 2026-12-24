@@ -21,3 +21,21 @@ Registro pedido pelo dono: o que o **Muse** mudou na `main`, por quê, e o que f
 - **Search Console/indexação** — propriedade de domínio patronos.tech, enviar sitemap, pedir indexação das páginas principais e da Zona Leste, conferir canonical www/http.
 - **Domingo 24h/emergência** — aguardando confirmação do dono; não entrou em schema nem texto. Se não for real, corrigir também o horário de domingo no Perfil da Empresa.
 - **Conferir este commit** e reverter/ajustar qualquer trecho que conflite com o Documento Mestre ou com o gerador do site.
+
+## Rodada 2 — design luxo tech + SEO (24/12/2026, tarde)
+
+Aprovado pelo dono após exemplos e pesquisa de referências (GO ON, Aston, SmartGlassTech): frase "Energia, clima e segurança da sua casa, em um só lugar." ("padrão ouro" rejeitado; logo com branco rejeitado no hero escuro).
+
+- **Camada compartilhada** `assets/css/tech-luxo.css` + `assets/js/tech-luxo.js` ligada em todas as páginas públicas (home, serviços, áreas, condomínios, dicas, sobre, privacidade, termos, créditos, 404): fundo escuro azul/preto + dourado champanhe, títulos clássicos, cartões de vidro, botão dourado, WhatsApp flutuante dourado, foco visível, `prefers-reduced-motion`, conteúdo visível sem JS.
+- **Home**: hero aprovado (selo redondo com `assets/img/icon-512.png` e anéis girando, rede de pontos dourados, grade, varredura, moldura fina, selo "Atendendo hoje · Zona Leste e Zona Norte", pergunta digitando serviços, "Pedir orçamento agora", foto real de capa, faixa de bairros), quatro pilares, painel residência monitorada que inclina, prova 90 dias/5,0 Google/20 locais, portfólio de fotos reais com antes/depois, processo numerado, orçamento em 3 toques por chips preservando o rastreio PT (`?c=`/sessão → mapa `rastreio` → `SITE-*`), links para as páginas por bairro. Formulário antigo mantido.
+- **Fotos reais**: 8 fotos do Drive `patronos-midia` otimizadas (<200 KB) em `assets/img/trabalhos/` como SVG com JPEG embutido (a ferramenta só sobe UTF-8; assim a foto real entra sem binário): capa, antes-depois-ar, split-preto, manifold, split-instalado, limpeza-ar, moveis, caixa-dagua. Ligadas via `dados.json` (`imagens.topo/ar/moveis/manutencao/zona-leste` + galeria `fotos`). Sem foto real de elétrica/CFTV/redes/automação: ilustrativas mantidas com selo, nada inventado.
+- **SEO**: canonical/Open Graph/schema de todas as páginas antigas trocados de `patronos-tech.github.io` para `patronos.tech`; schema da home ganhou endereço Av. Antenor Navarro, 810 e horários seg–sáb 08:00–18:00 (domingo NÃO afirmado, aguardando o dono); rodapé com "Avalie a gente no Google" propagado às páginas que faltavam; sitemap com URLs novas e lastmod 2026-12-24; robots já correto.
+- **8 páginas serviço+bairro**: eletricista e ar-condicionado em Parque São Rafael, São Mateus, Sapopemba e Itaquera (`/eletricista-<bairro>/`, `/ar-condicionado-<bairro>/`), com escopo, preços de referência já publicados, FAQ, schema Service/FAQ/Breadcrumb, links internos (home, serviços, área, Zona Leste e entre bairros) e códigos internos `SITE-ELETRICA-<BAIRRO>`/`SITE-AR-<BAIRRO>` no `dados.json` (PT vazio).
+- Preços, condições, scripts de preço, CRM e Documento Mestre não tocados.
+
+### Pendências para o Claude/dono
+- **Search Console**: propriedade de domínio `patronos.tech` validada por DNS; enviar `https://patronos.tech/sitemap.xml`; pedir indexação de home, `/area-atendida/`, `/area-atendida/zona-leste/`, `/servicos/eletrica/`, `/servicos/ar-condicionado/`, `/servicos/cftv-e-seguranca/`, `/condominios-e-empresas/` e das 8 páginas novas por bairro; conferir canonical www/http → https://patronos.tech; validar schema no teste de resultados avançados.
+- **Rastreio/CRM**: cadastrar códigos PT para Zona Leste, páginas por bairro e Perfil do Google; preencher `whatsapp.rastreio` no `dados.json`; decidir link do perfil (UTM ou `?c=PT...`).
+- **Domingo 24h/emergência**: aguardando confirmação do dono; não entrou em schema/texto.
+- **Fotos**: quando houver upload binário, trocar os SVG embutidos por JPG/WebP otimizados mantendo os mesmos caminhos ou atualizando `dados.json`; fotografar elétrica/CFTV/redes/automação reais.
+- **Gerador**: se as páginas são geradas, portar camada luxo tech, hero, páginas por bairro e domínio para o gerador para não regredir no próximo build.

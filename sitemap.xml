@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://patronos.tech/</loc><lastmod>2026-12-17</lastmod><priority>1.0</priority></url>
+  <url><loc>https://patronos.tech/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority></url>
   <url><loc>https://patronos.tech/area-atendida/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://patronos.tech/area-atendida/alphaville-barueri/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
   <url><loc>https://patronos.tech/area-atendida/praia-grande/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
@@ -15,13 +15,21 @@
   <url><loc>https://patronos.tech/dicas/sinais-fiacao-precisa-de-atencao/</loc><lastmod>2026-12-02</lastmod><priority>0.6</priority></url>
   <url><loc>https://patronos.tech/privacidade/</loc><lastmod>2026-12-17</lastmod><priority>0.3</priority></url>
   <url><loc>https://patronos.tech/servicos/</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
-  <url><loc>https://patronos.tech/servicos/ar-condicionado/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://patronos.tech/servicos/ar-condicionado/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://patronos.tech/servicos/automacao/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://patronos.tech/servicos/cftv-e-seguranca/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
-  <url><loc>https://patronos.tech/servicos/eletrica/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
+  <url><loc>https://patronos.tech/servicos/eletrica/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
   <url><loc>https://patronos.tech/servicos/manutencao-geral/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://patronos.tech/servicos/montagem-de-moveis/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://patronos.tech/servicos/redes-e-telefonia/</loc><lastmod>2026-12-17</lastmod><priority>0.8</priority></url>
   <url><loc>https://patronos.tech/sobre/</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
   <url><loc>https://patronos.tech/termos/</loc><lastmod>2026-12-02</lastmod><priority>0.3</priority></url>
+  <url><loc>https://patronos.tech/eletricista-parque-sao-rafael/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://patronos.tech/ar-condicionado-parque-sao-rafael/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://patronos.tech/eletricista-sao-mateus/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://patronos.tech/ar-condicionado-sao-mateus/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://patronos.tech/eletricista-sapopemba/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://patronos.tech/ar-condicionado-sapopemba/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://patronos.tech/eletricista-itaquera/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
+  <url><loc>https://patronos.tech/ar-condicionado-itaquera/</loc><lastmod>2026-12-24</lastmod><priority>0.8</priority></url>
 </urlset>
