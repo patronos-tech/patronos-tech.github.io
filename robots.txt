@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /scripts/
 
-Sitemap: https://patronos-tech.github.io/sitemap.xml
+Sitemap: https://patronos.tech/sitemap.xml

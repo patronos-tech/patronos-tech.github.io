@@ -25,7 +25,8 @@
       "SITE-MOVEIS": " de montagem de móveis",
       "SITE-MANUTENCAO": " de manutenção geral",
       "SITE-CONDOMINIOS": " para condomínio ou empresa",
-      "SITE-AREA": ""
+      "SITE-AREA": "",
+      "SITE-ZONA-LESTE": " na Zona Leste"
     },
     "rastreio": {
       "SITE-INICIO": "",
@@ -37,7 +38,8 @@
       "SITE-MOVEIS": "",
       "SITE-MANUTENCAO": "",
       "SITE-CONDOMINIOS": "",
-      "SITE-AREA": ""
+      "SITE-AREA": "",
+      "SITE-ZONA-LESTE": ""
     }
   },
   "imagens": {
@@ -120,6 +122,10 @@
     "dica-moveis": {
       "foto": "",
       "alt": "Chave de fenda fixando um suporte metálico"
+    },
+    "zona-leste": {
+      "foto": "",
+      "alt": "Vista noturna de prédios de São Paulo"
     }
   },
   "fotos": [],
